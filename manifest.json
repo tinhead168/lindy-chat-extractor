@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Lindy Chat Extractor (Text + JSON)",
+  "version": "1.7.7",
+  "description": "Extracts rendered Lindy chat transcripts to descriptive JSON and raw TXT with one click. Anchored to Lindy\u2019s proven container.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://*.lindy.ai/*",
+    "https://lindy.ai/*",
+    "https://chat.lindy.ai/*"
+  ],
+  "action": {
+    "default_title": "Extract Lindy Chat",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
